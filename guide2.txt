@@ -1,0 +1,20 @@
+Compile:
+gcc program.c
+
+Run:
+./a.out
+
+Example:
+Enter number of vertices: 4
+Enter adjacency matrix:
+0 1 1 0
+1 0 1 1
+1 1 0 0
+0 1 0 0
+Enter starting vertex: 0
+
+Output:
+DFS Traversal: 0 1 2 3
+BFS Traversal: 0 1 2 3
+DFS Time Complexity: O(V + E)
+BFS Time Complexity: O(V + E)

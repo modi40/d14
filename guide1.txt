@@ -1,0 +1,16 @@
+Compile:
+gcc program.c
+
+Run:
+./a.out
+
+Example:
+Enter number of elements: 5
+Enter elements:
+9 5 1 4 3
+
+Output:
+Sorted elements:
+1 3 4 5 9
+Time required: 0.000001 seconds
+Time Complexity: O(n^2)
